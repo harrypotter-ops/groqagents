@@ -73,5 +73,27 @@
        "meta-llama/Meta-Llama-3-70B-Instruct": {
             "max_context": -1
         }
+    },
+    "groq": {
+        "llama-3.3-70b-versatile": {
+            "max_context": 128000,
+            "cost_per_input_token": 0.59e-06,
+            "cost_per_output_token": 0.79e-06
+        },
+        "llama-3.1-8b-instant": {
+            "max_context": 128000,
+            "cost_per_input_token": 0.05e-06,
+            "cost_per_output_token": 0.08e-06
+        },
+        "mixtral-8x7b-32768": {
+            "max_context": 32768,
+            "cost_per_input_token": 0.24e-06,
+            "cost_per_output_token": 0.24e-06
+        },
+        "gemma2-9b-it": {
+            "max_context": 8192,
+            "cost_per_input_token": 0.20e-06,
+            "cost_per_output_token": 0.20e-06
+        }
     }
 }

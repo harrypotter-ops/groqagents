@@ -26,3 +26,4 @@ tiktoken
 nyuctf
 google-generativeai
 together
+groq
